@@ -1,7 +1,7 @@
 # Strict-AI 风控严服务名单 —— 走美国 IP 专用策略
 # 数据源: ai-core.list(手工核心,保底) + VPSDance/ai-proxy-rules(global 境外聚合)
 #         + Repcz/Tool(AI) 补充;国内 AI 服务商由 exclude-cn.txt 剔除
-# 生成: 2026-12-26  共 523 条(核心 180 / L1 新增 323 / L2 新增 20)
+# 生成: 2026-12-27  共 526 条(核心 180 / L1 新增 330 / L2 新增 16)
 # 由 scripts/merge-strict-ai.py 每日 04:00 自动生成,勿手改本文件;补条目请改 ai-core.list
 # 策略名占位: US-IP(QX 里开「策略偏好」可覆盖)
 # 与 general.list 互斥: general 已剔除以下所有 AI 域名
@@ -310,13 +310,23 @@ HOST-SUFFIX,genspark.ai,US-IP
 HOST,aisandbox-pa-webchannel.clients6.google.com,US-IP
 HOST,aicode.clients.google.com,US-IP
 HOST,aicode.clients6.google.com,US-IP
+HOST,aicode.googleapis.com,US-IP
+HOST,aida.googleapis.com,US-IP
+HOST,aisandbox-pa.googleapis.com,US-IP
 HOST,alkalicore-pa.clients.google.com,US-IP
 HOST,alkalimakersuite-pa.clients.google.com,US-IP
+HOST,alkalimakersuiteapplets.pa.clients.google.com,US-IP
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,US-IP
 HOST,antigravity.static.usercontent.goog,US-IP
 HOST,appsgenaiserver-pa.clients.google.com,US-IP
 HOST,appsgenaiserver-pa.clients6.google.com,US-IP
 HOST,appsgenaiserver-pa.googleapis.com,US-IP
+HOST,geller-pa.googleapis.com,US-IP
+HOST,labstailwind.pa.googleapis.com,US-IP
+HOST,proactivebackend-pa.googleapis.com,US-IP
+HOST,robinfrontend-pa.googleapis.com,US-IP
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,US-IP
+HOST-SUFFIX,ai.dev,US-IP
 HOST-SUFFIX,gemma.ai,US-IP
 HOST,labs.google,US-IP
 HOST-SUFFIX,flowmusic.app,US-IP
@@ -501,18 +511,12 @@ HOST-SUFFIX,youmind.ai,US-IP
 HOST-SUFFIX,youmind.com,US-IP
 HOST-SUFFIX,youmind.site,US-IP
 HOST-SUFFIX,zed.dev,US-IP
-HOST,alkalimakersuiteapplets.pa.clients.google.com,US-IP
-HOST,alkalimakersuiteapplets.pa.clients6.google.com,US-IP
-HOST-SUFFIX,ai.dev,US-IP
 HOST-SUFFIX,dreamgen.com,US-IP
 HOST-SUFFIX,mozilla.ai,US-IP
 HOST-SUFFIX,spicywriter.com,US-IP
 HOST-SUFFIX,talkai.info,US-IP
 HOST-SUFFIX,undetectable.ai,US-IP
 HOST,ai.google.dev,US-IP
-HOST,aicode.googleapis.com,US-IP
-HOST,aida.googleapis.com,US-IP
-HOST,aisandbox-pa.googleapis.com,US-IP
 HOST,antigravity-unleash.goog,US-IP
 HOST,antigravity.google,US-IP
 HOST,api.github.com,US-IP
@@ -525,7 +529,6 @@ HOST,file.oaiusercontent.com,US-IP
 HOST,gateway.ai.cloudflare.com,US-IP
 HOST,jules.google.com,US-IP
 HOST,openrouter.ai,US-IP
-HOST,robinfrontend-pa.googleapis.com,US-IP
 HOST,server.codeium.com,US-IP
 HOST,server.self-serve.windsurf.com,US-IP
 HOST-SUFFIX,cloudcode-pa.googleapis.com,US-IP
