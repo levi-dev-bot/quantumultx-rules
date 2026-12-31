@@ -1,7 +1,7 @@
 # Strict-AI 风控严服务名单 —— 走美国 IP 专用策略
 # 数据源: ai-core.list(手工核心,保底) + VPSDance/ai-proxy-rules(global 境外聚合)
 #         + Repcz/Tool(AI) 补充;国内 AI 服务商由 exclude-cn.txt 剔除
-# 生成: 2026-12-30  共 532 条(核心 180 / L1 新增 336 / L2 新增 16)
+# 生成: 2026-12-31  共 564 条(核心 180 / L1 新增 368 / L2 新增 16)
 # 由 scripts/merge-strict-ai.py 每日 04:00 自动生成,勿手改本文件;补条目请改 ai-core.list
 # 策略名占位: US-IP(QX 里开「策略偏好」可覆盖)
 # 与 general.list 互斥: general 已剔除以下所有 AI 域名
@@ -187,12 +187,15 @@ HOST-SUFFIX,poecdn.net,US-IP
 HOST-SUFFIX,g.ai,US-IP
 HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com,US-IP
 HOST-SUFFIX,302.ai,US-IP
+HOST-SUFFIX,acestudio.ai,US-IP
+HOST-SUFFIX,tdacestudio.com,US-IP
 HOST-SUFFIX,agentclientprotocol.com,US-IP
 HOST-SUFFIX,firefly.adobe.com,US-IP
 HOST-SUFFIX,firefly.adobe.io,US-IP
 HOST,api.inferera.com,US-IP
 HOST-SUFFIX,aihubmix.com,US-IP
 HOST-SUFFIX,aiva.ai,US-IP
+HOST-SUFFIX,akool.com,US-IP
 HOST,aws-language-servers.us-east-1.amazonaws.com,US-IP
 HOST,aws-toolkit-language-servers.amazonaws.com,US-IP
 HOST,client-telemetry.us-east-1.amazonaws.com,US-IP
@@ -209,6 +212,7 @@ HOST-SUFFIX,q.eu-central-1.amazonaws.com,US-IP
 HOST-SUFFIX,q.us-east-1.amazonaws.com,US-IP
 HOST-SUFFIX,sso.amazonaws.com,US-IP
 HOST-SUFFIX,anythingllm.com,US-IP
+HOST-SUFFIX,arcads.ai,US-IP
 HOST-SUFFIX,artificialanalysis.ai,US-IP
 HOST-SUFFIX,augmentcode.com,US-IP
 HOST,speech.azure.us,US-IP
@@ -221,8 +225,10 @@ HOST-SUFFIX,beatoven.ai,US-IP
 HOST,prompt-to-audio.lovable.app,US-IP
 HOST-SUFFIX,bfl.ai,US-IP
 HOST-SUFFIX,bolt.new,US-IP
+HOST-SUFFIX,boomy.com,US-IP
 HOST-SUFFIX,byteoversea.com,US-IP
 HOST-SUFFIX,dola.com,US-IP
+HOST-SUFFIX,traecdn.ai,US-IP
 HOST,ark.ap-southeast.bytepluses.com,US-IP
 HOST-SUFFIX,cartesia.ai,US-IP
 HOST-SUFFIX,cerebras.ai,US-IP
@@ -261,12 +267,18 @@ HOST,default.exp-tas.com,US-IP
 HOST,edgeservices.bing.com,US-IP
 HOST,origin-tracker.githubusercontent.com,US-IP
 HOST-SUFFIX,copilot-stg.com,US-IP
+HOST-SUFFIX,creatify.ai,US-IP
 HOST-SUFFIX,crewai.com,US-IP
 HOST-SUFFIX,cursor-cdn.com,US-IP
 HOST-SUFFIX,cursor.com,US-IP
 HOST-SUFFIX,cursor.sh,US-IP
 HOST-SUFFIX,cursorapi.com,US-IP
 HOST-SUFFIX,cursorvm.com,US-IP
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com,US-IP
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com,US-IP
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com,US-IP
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com,US-IP
+HOST-SUFFIX,d-id.com,US-IP
 HOST-SUFFIX,deepgram.com,US-IP
 HOST-SUFFIX,deepinfra.com,US-IP
 HOST-SUFFIX,descript.com,US-IP
@@ -302,8 +314,12 @@ HOST-SUFFIX,fal.ai,US-IP
 HOST-SUFFIX,fal.media,US-IP
 HOST-SUFFIX,fal.run,US-IP
 HOST-SUFFIX,falrun.com,US-IP
+HOST,weave.figma.com,US-IP
+HOST-SUFFIX,weavy.ai,US-IP
 HOST-SUFFIX,fireworks.ai,US-IP
 HOST-SUFFIX,fish.audio,US-IP
+HOST-SUFFIX,flora.ai,US-IP
+HOST-SUFFIX,florafauna.ai,US-IP
 HOST-SUFFIX,flova.ai,US-IP
 HOST-SUFFIX,gamma.app,US-IP
 HOST-SUFFIX,genspark.ai,US-IP
@@ -355,6 +371,7 @@ HOST-SUFFIX,h2o.ai,US-IP
 HOST-SUFFIX,hailuoai.video,US-IP
 HOST-SUFFIX,happyhorse.com,US-IP
 HOST-SUFFIX,happywan.com,US-IP
+HOST-SUFFIX,hedra.com,US-IP
 HOST-SUFFIX,hermes-agent.nousresearch.com,US-IP
 HOST-SUFFIX,heygen.ai,US-IP
 HOST-SUFFIX,heygen.com,US-IP
@@ -379,6 +396,10 @@ HOST,tempfile.redpandaai.co,US-IP
 HOST-SUFFIX,kilo.ai,US-IP
 HOST-SUFFIX,kilo.codes,US-IP
 HOST-SUFFIX,kiro.dev,US-IP
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,US-IP
+HOST-SUFFIX,arpeggi.io,US-IP
+HOST-SUFFIX,kits.ai,US-IP
+HOST-SUFFIX,kitsstorage.com,US-IP
 HOST-SUFFIX,krea.ai,US-IP
 HOST-SUFFIX,langchain.com,US-IP
 HOST-SUFFIX,leonardo.ai,US-IP
@@ -402,7 +423,11 @@ HOST-SUFFIX,aidemos.meta.com,US-IP
 HOST-SUFFIX,metaaiusercontent.com,US-IP
 HOST-SUFFIX,vibes.ai,US-IP
 HOST-SUFFIX,midjourney.com,US-IP
+HOST-SUFFIX,captions-cdn.xyz,US-IP
+HOST-SUFFIX,captions.ai,US-IP
+HOST-SUFFIX,mirage.app,US-IP
 HOST-SUFFIX,mistral.ai,US-IP
+HOST-SUFFIX,mubert.com,US-IP
 HOST-SUFFIX,mureka.ai,US-IP
 HOST-SUFFIX,murf.ai,US-IP
 HOST-SUFFIX,musicgpt.com,US-IP
@@ -441,11 +466,13 @@ HOST-SUFFIX,openclaw.ai,US-IP
 HOST-SUFFIX,opencode.ai,US-IP
 HOST-SUFFIX,openrouter.ai,US-IP
 HOST-SUFFIX,openspec.dev,US-IP
+HOST-SUFFIX,opus.pro,US-IP
 HOST-SUFFIX,otter.ai,US-IP
 HOST-SUFFIX,phind.com,US-IP
 HOST-SUFFIX,pika.art,US-IP
 HOST-SUFFIX,pixverse.ai,US-IP
 HOST-SUFFIX,plannotator.ai,US-IP
+HOST-SUFFIX,pollo.ai,US-IP
 HOST-SUFFIX,rask.ai,US-IP
 HOST-SUFFIX,recraft.ai,US-IP
 HOST-SUFFIX,replicate.com,US-IP
@@ -456,6 +483,9 @@ HOST-SUFFIX,repl.it,US-IP
 HOST-SUFFIX,replit.app,US-IP
 HOST-SUFFIX,replit.com,US-IP
 HOST-SUFFIX,replit.dev,US-IP
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,US-IP
+HOST,rh-hk-images.xiaoyaoyou.com,US-IP
+HOST-SUFFIX,runninghub.ai,US-IP
 HOST-SUFFIX,runway.com,US-IP
 HOST-SUFFIX,runwayml.com,US-IP
 HOST,dnznrvs05pmza.cloudfront.net,US-IP
@@ -474,6 +504,8 @@ HOST-SUFFIX,speechify.com,US-IP
 HOST,us-central1-speechifymobile.cloudfunctions.net,US-IP
 HOST-SUFFIX,stability.ai,US-IP
 HOST-SUFFIX,stableaudio.com,US-IP
+HOST-SUFFIX,submagic.co,US-IP
+HOST-SUFFIX,submagic.pro,US-IP
 HOST-SUFFIX,suno.ai,US-IP
 HOST-SUFFIX,suno.com,US-IP
 HOST-SUFFIX,synthesia.io,US-IP
